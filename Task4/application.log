@@ -1,0 +1,7 @@
+2026-06-03 15:20:46.510 | INFO    | === Application Started ===
+2026-06-03 15:23:58.634 | ERROR   | Cannot open file: 1
+2026-06-03 15:23:58.634 | ERROR   | Failed to load graph: 1
+2026-06-03 15:25:04.528 | INFO    | === Application Started ===
+2026-06-03 15:27:20.201 | INFO    | Graph loaded: graph.txt | Vertices: 6
+2026-06-03 15:27:20.201 | INFO    | User loaded graph: graph.txt
+2026-06-03 15:27:42.771 | INFO    | === Application Closed ===
